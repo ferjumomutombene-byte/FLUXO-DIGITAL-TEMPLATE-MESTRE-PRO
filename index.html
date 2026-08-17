@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5efe6">
+  <title>Convite Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&family=Libre+Baskerville:ital@0;1&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="preloader" class="preloader"><div class="preloader-mark">A <span>&</span> S</div><div class="preloader-line"></div></div>
+
+  <header class="nav">
+    <a class="brand" href="#inicio"><span id="navMonogram">A & S</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <nav id="menu">
+      <a href="#historia">História</a><a href="#galeria">Galeria</a><a href="#programacao">Programa</a>
+      <a href="#local">Local</a><a href="#presentes">Presentes</a><a href="#rsvp">RSVP</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-media"></div><div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroTitle"></h1>
+        <div class="gold-rule"></div>
+        <p class="date" id="heroDate"></p>
+        <p class="hero-subtitle" id="heroSubtitle"></p>
+        <a href="#convite" class="btn btn-outline">DESCOBRIR O CONVITE <span>↓</span></a>
+      </div>
+      <div class="scroll-cue">DESLIZE PARA DESCOBRIR</div>
+    </section>
+
+    <section class="quote section-light" id="convite">
+      <div class="container narrow">
+        <p class="eyebrow">UM MOMENTO ESPECIAL</p>
+        <blockquote id="quoteText"></blockquote>
+        <p class="quote-ref" id="quoteRef"></p>
+      </div>
+    </section>
+
+    <section class="story section-cream" id="historia">
+      <div class="container">
+        <p class="eyebrow">A NOSSA HISTÓRIA</p>
+        <h2>Uma história<br>escrita a dois.</h2>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <section class="gallery section-dark" id="galeria">
+      <div class="container">
+        <p class="eyebrow">OS NOIVOS</p>
+        <h2>Duas vidas,<br>uma história.</h2>
+        <div class="gallery-grid" id="galleryGrid"></div>
+        <p class="gallery-note">O amor não é apenas encontrar alguém. É encontrar alguém com quem queremos viver todos os próximos capítulos.</p>
+      </div>
+    </section>
+
+    <section class="countdown section-light">
+      <div class="container narrow">
+        <p class="eyebrow">CONTAGEM REGRESSIVA</p>
+        <h2>O grande dia<br>está chegando.</h2>
+        <div class="count-grid">
+          <div><strong id="days">00</strong><span>DIAS</span></div>
+          <div><strong id="hours">00</strong><span>HORAS</span></div>
+          <div><strong id="minutes">00</strong><span>MINUTOS</span></div>
+          <div><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="program section-cream" id="programacao">
+      <div class="container">
+        <p class="eyebrow">PROGRAMAÇÃO</p><h2>O grande dia.</h2>
+        <div class="schedule" id="schedule"></div>
+      </div>
+    </section>
+
+    <section class="location section-light" id="local">
+      <div class="container location-card">
+        <div><p class="eyebrow">ONDE VAMOS CELEBRAR</p><h2 id="locationName"></h2><p id="locationAddress"></p></div>
+        <a id="mapsBtn" class="btn btn-solid" target="_blank" rel="noopener">ABRIR NO GOOGLE MAPS ↗</a>
+      </div>
+    </section>
+
+    <section class="gifts section-dark" id="presentes">
+      <div class="container">
+        <p class="eyebrow">UM GESTO DE CARINHO</p>
+        <h2>Presentes escolhidos<br>com amor.</h2>
+        <p class="lead">Escolha um presente da nossa lista. Ao reservar, ele fica marcado para evitar duplicações.</p>
+        <div class="gift-grid" id="giftGrid"></div>
+        <div class="guest-box">
+          <label for="guestName">Seu nome</label>
+          <input id="guestName" type="text" placeholder="Digite seu nome">
+          <p class="small">O seu nome também pode vir automaticamente no link: <code>?convidado=Nome</code></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp section-cream" id="rsvp">
+      <div class="container narrow center">
+        <p class="eyebrow">CONFIRMAÇÃO</p><h2>Esperamos por você.</h2>
+        <p>Confirme a sua presença para que possamos preparar cada detalhe com carinho.</p>
+        <div class="rsvp-actions">
+          <a id="whatsappBtn" class="btn btn-solid" target="_blank" rel="noopener">CONFIRMAR PELO WHATSAPP</a>
+          <a id="emailBtn" class="btn btn-outline-dark">ENVIAR POR EMAIL</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="signature section-dark">
+      <div class="container center">
+        <p class="made">CONVITE CRIADO POR</p>
+        <img id="companyLogo" class="company-logo" alt="Fluxo Digital 258">
+        <p class="company-slogan" id="companySlogan"></p>
+        <div class="signature-line"></div>
+        <p class="contact-line"><span id="companyWhatsapp"></span> · <span id="companyEmail"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="themeSwitcher" class="theme-switcher">
+    <span>MODELO</span>
+    <button data-theme="editorial">Editorial</button><button data-theme="romantic">Romântico</button>
+    <button data-theme="dark">Dark Luxury</button><button data-theme="botanical">Botânico</button><button data-theme="cinematic">Cinemático</button>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="config.js"></script><script src="countdown.js"></script><script src="app.js"></script>
+</body>
+</html>
